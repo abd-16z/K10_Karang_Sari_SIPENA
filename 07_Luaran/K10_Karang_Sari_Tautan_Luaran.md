@@ -1,12 +1,32 @@
-# SIPENA • SMP Karya Utama
+# Daftar luaran SIPENA
 
-Kelompok 10, Desa Karang Sari, Lampung Selatan  
-Kapita Selekta IF25-41031 • ITERA • Ganjil 2026/2027
+**Kelompok 10 · SMP Karya Utama · Desa Karang Sari**  
+Kapita Selekta IF25-41031 · Institut Teknologi Sumatera · Ganjil 2026/2027
 
-- [Aplikasi SIPENA](https://sipena-penilaian-akademik.vercel.app/)
-- [Repositori produk](https://github.com/Dhiandra67/SIPENA)
-- [Video demonstrasi kelompok](https://youtu.be/9Uem0--M2Uw?feature=shared)
-- [Artikel media massa di Kompasiana](https://www.kompasiana.com/salsabilafrag39/6ae3737bed641567b452da8a/mahasiswa-itera-kembangkan-sipena-digitalisasi-penilaian-smp-karya-utama)
-- [Panduan pengguna](../03_Produk/K10_Karang_Sari_User_Guide.pdf)
+[Kembali ke README dan pembagian tugas](../README.md)
 
-Artikel ilmiah bersifat opsional. Tautan belum tersedia.
+## Produk dan publikasi kelompok
+
+| Luaran | Akses |
+| --- | --- |
+| Aplikasi web | [Buka SIPENA](https://sipena-penilaian-akademik.vercel.app/) |
+| Repositori produk | [Dhiandra67/SIPENA di GitHub](https://github.com/Dhiandra67/SIPENA) |
+| Panduan pengguna | [Unduh panduan PDF](../03_Produk/K10_Karang-Sari_User-Guide.pdf) |
+| Video demonstrasi kelompok | [Tonton di YouTube](https://youtu.be/9Uem0--M2Uw?feature=shared) |
+| Artikel media massa | [Mahasiswa ITERA Kembangkan SIPENA, Digitalisasi Penilaian SMP Karya Utama](https://www.kompasiana.com/salsabilafrag39/6ae3737bed641567b452da8a/mahasiswa-itera-kembangkan-sipena-digitalisasi-penilaian-smp-karya-utama) |
+| Artikel ilmiah | Artikel ilmiah, bukti pengiriman, dan LoA bersifat opsional dan belum tercantum di repositori ini. |
+
+## Dokumen pengumpulan
+
+| Folder | Berkas |
+| --- | --- |
+| 01 Laporan | [Laporan akhir](../01_Laporan/K10_Karang-Sari_Laporan-Akhir.pdf) |
+| 04 Serah terima | [Berita Acara Serah Terima (BAST)](../04_Serah_Terima/K10_Karang-Sari_BAST.pdf) |
+| 05 Izin dan etika | [Izin kegiatan dan publikasi](../05_Izin_Etika/K10_Karang-Sari_Izin-Kegiatan-dan-Publikasi.pdf) · [Pernyataan orisinalitas](../05_Izin_Etika/K10_Karang-Sari_Pernyataan-Orisinalitas.pdf) |
+| 06 Presentasi | [Slide presentasi akhir](../06_Presentasi/K10_Karang-Sari_Presentasi-Akhir.pdf) |
+
+## Logbook individu
+
+| Nama | NIM | Dokumen | Video kegiatan |
+| --- | --- | --- | --- |
+| Abdul Aziz | 124140151 | [Logbook PDF](../08_Logbook_Pribadi/K10_Karang-Sari_Logbook_124140151.pdf) | [Tonton di YouTube](https://youtu.be/bWce4q8madw) |

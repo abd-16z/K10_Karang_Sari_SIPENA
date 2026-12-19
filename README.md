@@ -1,29 +1,36 @@
 # SIPENA | Sistem Penilaian Akademik Siswa
 
-**Kelompok 10 · Desa Karang Sari, Kecamatan Jati Agung, Lampung Selatan**  
-Kapita Selekta IF25-41031 · S1 Teknik Informatika · Institut Teknologi Sumatera · Ganjil 2026/2027
+**Kelompok 10 · Kapita Selekta IF25-41031 · Ganjil 2026/2027**  
+S1 Teknik Informatika · Institut Teknologi Sumatera  
+Mitra proyek SDGs Desa 4 (Pendidikan Berkualitas) · SMP Karya Utama, Desa Karang Sari, Kecamatan Jati Agung, Lampung Selatan
 
-SIPENA membantu guru SMP Karya Utama mengisi komponen nilai dan menghitung nilai akhir. Operator dapat memeriksa kelengkapan, menyusun peringkat, dan mengekspor rekap kelas untuk e-Rapor.
+[Buka SIPENA](https://sipena-penilaian-akademik.vercel.app/) · [Kode sumber](https://github.com/Dhiandra67/SIPENA) · [Video demonstrasi](https://youtu.be/9Uem0--M2Uw?feature=shared) · [Seluruh luaran](07_Luaran/K10_Karang_Sari_Tautan_Luaran.md)
+
+SIPENA membantu guru memasukkan nilai dan menghitung nilai akhir berdasarkan bobot tiap komponen. Operator sekolah dapat memeriksa kelengkapan nilai, menyusun peringkat kelas, dan mengekspor rekap untuk e-Rapor.
+
+## Anggota Kelompok 10
+
+| Nama | NIM | Peran | Tanggung jawab |
+| --- | --- | --- | --- |
+| Regina Cahyani Puteri | 124140063 | Project Manager | Mengoordinasikan proyek, wawancara, observasi, dan publikasi. |
+| Tarisa Menova | 124140039 | UI/UX Designer | Merancang tampilan input nilai, pengaturan bobot, dan rekap kelas. |
+| Salsabila Afra Gunas | 124140069 | Frontend Developer | Mengembangkan halaman masuk, dasbor guru, dan formulir pengisian nilai. |
+| Cania Febriyanti | 124140153 | Frontend Developer | Mengembangkan tampilan pengaturan bobot, rekap nilai, dan peringkat. |
+| Abdul Aziz | 124140151 | Backend Developer | Mengelola basis data PostgreSQL dan mengembangkan API autentikasi serta pengelolaan data. |
+| Rasya Dhiandra Bangsawan | 124140163 | Backend Developer | Mengembangkan logika penghitungan nilai akhir, pemeringkatan kelas, dan pengolahan hasil. |
+
+Pembagian tugas mengacu pada [laporan akhir, halaman 24](01_Laporan/K10_Karang-Sari_Laporan-Akhir.pdf#page=28) dan [repositori produk](https://github.com/Dhiandra67/SIPENA).
 
 ## Berkas pengumpulan
 
-| No. | Luaran | Berkas |
-| --- | --- | --- |
-| 01 | Laporan akhir, salinan publik | [PDF](01_Laporan/K10_Karang_Sari_Laporan_Akhir.pdf) · [Word](01_Laporan/K10_Karang_Sari_Laporan_Akhir.docx) |
-| 02 | Artikel ilmiah, bukti submit, dan LoA | Opsional, belum tersedia |
-| 03 | Produk dan panduan pengguna | [Kode sumber](https://github.com/Dhiandra67/SIPENA) · [Panduan PDF](03_Produk/K10_Karang_Sari_User_Guide.pdf) |
-| 04 | Serah terima | [Draf BAST](04_Serah_Terima/K10_Karang_Sari_BAST_Draf.md) · [Usulan hosting dan penanggung jawab](04_Serah_Terima/K10_Karang_Sari_Rencana_Hosting_Draf.md) |
-| 05 | Izin dan etika | [Formulir izin](05_Izin_Etika/K10_Karang_Sari_Izin_Kegiatan_dan_Publikasi_Draf.md) · [Draf pernyataan orisinalitas](05_Izin_Etika/K10_Karang_Sari_Pernyataan_Orisinalitas_Draf.md) |
-| 06 | Presentasi akhir | [PowerPoint](06_Presentasi/K10_Karang_Sari_Presentasi_Akhir.pptx) |
-| 07 | Tautan seluruh luaran | [Daftar tautan](07_Luaran/K10_Karang_Sari_Tautan_Luaran.md) |
+| Folder | Berkas |
+| --- | --- |
+| 01 Laporan | [Laporan akhir](01_Laporan/K10_Karang-Sari_Laporan-Akhir.pdf) |
+| 03 Produk | [Panduan pengguna](03_Produk/K10_Karang-Sari_User-Guide.pdf) |
+| 04 Serah terima | [Berita Acara Serah Terima (BAST)](04_Serah_Terima/K10_Karang-Sari_BAST.pdf) |
+| 05 Izin dan etika | [Izin kegiatan dan publikasi](05_Izin_Etika/K10_Karang-Sari_Izin-Kegiatan-dan-Publikasi.pdf) · [Pernyataan orisinalitas](05_Izin_Etika/K10_Karang-Sari_Pernyataan-Orisinalitas.pdf) |
+| 06 Presentasi | [Slide presentasi akhir](06_Presentasi/K10_Karang-Sari_Presentasi-Akhir.pdf) |
+| 07 Luaran | [Daftar tautan luaran](07_Luaran/K10_Karang_Sari_Tautan_Luaran.md) · [Artikel Kompasiana](https://www.kompasiana.com/salsabilafrag39/6ae3737bed641567b452da8a/mahasiswa-itera-kembangkan-sipena-digitalisasi-penilaian-smp-karya-utama) |
+| 08 Logbook pribadi | [Logbook Abdul Aziz](08_Logbook_Pribadi/K10_Karang-Sari_Logbook_124140151.pdf) · [Video individu](https://youtu.be/bWce4q8madw) |
 
-**Status administrasi** — BAST, penetapan penanggung jawab hosting, izin tertulis, dan pernyataan orisinalitas masih memerlukan dokumen yang disahkan. Identitas anggota ditulis dengan kode. Salinan publik tidak menyertakan gambar tanda tangan, stempel, foto peserta, atau daftar siswa.
-
-## Akses produk dan publikasi
-
-- [Aplikasi SIPENA](https://sipena-penilaian-akademik.vercel.app/)
-- [Repositori produk](https://github.com/Dhiandra67/SIPENA)
-- [Video demonstrasi kelompok](https://youtu.be/9Uem0--M2Uw?feature=shared)
-- [Artikel media massa di Kompasiana](https://www.kompasiana.com/salsabilafrag39/6ae3737bed641567b452da8a/mahasiswa-itera-kembangkan-sipena-digitalisasi-penilaian-smp-karya-utama)
-- [Panduan pengguna](03_Produk/K10_Karang_Sari_User_Guide.pdf)
-
+Artikel ilmiah, bukti pengiriman, dan LoA bersifat opsional dan belum tercantum di repositori ini.

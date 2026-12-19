@@ -29,3 +29,5 @@ Kapita Selekta IF25-41031 · Institut Teknologi Sumatera · Ganjil 2026/2027
 | Nama | NIM | Dokumen | Video kegiatan |
 | --- | --- | --- | --- |
 | Abdul Aziz | 124140151 | [Logbook PDF](../08_Logbook_Pribadi/K10_Karang-Sari_Logbook_124140151.pdf) | [Tonton di YouTube](https://youtu.be/bWce4q8madw) |
+| Cania Febriyanti | 124140153 | [Folder logbook](https://github.com/abd-16z/K10_Karang_Sari_SIPENA/tree/main/08_Logbook_Pribadi) | — |
+| Rasya Dhiandra Bangsawan | 124140163 | [Folder logbook](https://github.com/abd-16z/K10_Karang_Sari_SIPENA/tree/main/08_Logbook_Pribadi) | — |

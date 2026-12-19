@@ -28,6 +28,9 @@ Kapita Selekta IF25-41031 · Institut Teknologi Sumatera · Ganjil 2026/2027
 
 | Nama | NIM | Dokumen | Video kegiatan |
 | --- | --- | --- | --- |
+| Tarisa Menova | 124140039 | [Logbook PDF](../08_Logbook_Pribadi/K10_Karang-Sari_Logbook-124140039.pdf) | [Tonton di YouTube](https://youtu.be/hQTImHguCAQ) |
+| Regina Cahyani Puteri | 124140063 | [Logbook PDF](../08_Logbook_Pribadi/K10_Karang-Sari_Logbook-124140063.pdf) | [Tonton di YouTube](https://youtu.be/NOtO_i_WPBw) |
+| Salsabila Afra Gunas | 124140069 | [Logbook PDF](../08_Logbook_Pribadi/K10_Karang-Sari_Logbook-124140069.pdf) | [Tonton di YouTube](https://youtu.be/gO4gfVE8-yg) |
 | Abdul Aziz | 124140151 | [Logbook PDF](../08_Logbook_Pribadi/K10_Karang-Sari_Logbook_124140151.pdf) | [Tonton di YouTube](https://youtu.be/bWce4q8madw) |
 | Cania Febriyanti | 124140153 | [Folder logbook](https://github.com/abd-16z/K10_Karang_Sari_SIPENA/tree/main/08_Logbook_Pribadi) | — |
 | Rasya Dhiandra Bangsawan | 124140163 | [Folder logbook](https://github.com/abd-16z/K10_Karang_Sari_SIPENA/tree/main/08_Logbook_Pribadi) | — |

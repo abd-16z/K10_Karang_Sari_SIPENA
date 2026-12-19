@@ -33,4 +33,15 @@ Pembagian tugas mengacu pada [laporan akhir, halaman 24](01_Laporan/K10_Karang-S
 | 05 Izin dan etika | [Izin kegiatan dan publikasi](05_Izin_Etika/K10_Karang-Sari_Izin-Kegiatan-dan-Publikasi.pdf) · [Pernyataan orisinalitas](05_Izin_Etika/K10_Karang-Sari_Pernyataan-Orisinalitas.pdf) |
 | 06 Presentasi | [Slide presentasi akhir](06_Presentasi/K10_Karang-Sari_Presentasi-Akhir.pdf) |
 | 07 Luaran | [Daftar tautan luaran](07_Luaran/K10_Karang_Sari_Tautan_Luaran.md) · [Artikel Kompasiana](https://www.kompasiana.com/salsabilafrag39/6ae3737bed641567b452da8a/mahasiswa-itera-kembangkan-sipena-digitalisasi-penilaian-smp-karya-utama) |
-| 08 Logbook pribadi | [Logbook Abdul Aziz](08_Logbook_Pribadi/K10_Karang-Sari_Logbook_124140151.pdf) · [Video individu](https://youtu.be/bWce4q8madw)<br>[Cania Febriyanti · Folder logbook](https://github.com/abd-16z/K10_Karang_Sari_SIPENA/tree/main/08_Logbook_Pribadi)<br>[Rasya Dhiandra Bangsawan · Folder logbook](https://github.com/abd-16z/K10_Karang_Sari_SIPENA/tree/main/08_Logbook_Pribadi) |
+| 08 Logbook pribadi | [Logbook dan video per anggota](#logbook-individu) |
+
+## Logbook individu
+
+| Nama | NIM | Dokumen | Video kegiatan |
+| --- | --- | --- | --- |
+| Tarisa Menova | 124140039 | [Logbook PDF](08_Logbook_Pribadi/K10_Karang-Sari_Logbook-124140039.pdf) | [Tonton di YouTube](https://youtu.be/hQTImHguCAQ) |
+| Regina Cahyani Puteri | 124140063 | [Logbook PDF](08_Logbook_Pribadi/K10_Karang-Sari_Logbook-124140063.pdf) | [Tonton di YouTube](https://youtu.be/NOtO_i_WPBw) |
+| Salsabila Afra Gunas | 124140069 | [Logbook PDF](08_Logbook_Pribadi/K10_Karang-Sari_Logbook-124140069.pdf) | [Tonton di YouTube](https://youtu.be/gO4gfVE8-yg) |
+| Abdul Aziz | 124140151 | [Logbook PDF](08_Logbook_Pribadi/K10_Karang-Sari_Logbook_124140151.pdf) | [Tonton di YouTube](https://youtu.be/bWce4q8madw) |
+| Cania Febriyanti | 124140153 | [Folder logbook](https://github.com/abd-16z/K10_Karang_Sari_SIPENA/tree/main/08_Logbook_Pribadi) | — |
+| Rasya Dhiandra Bangsawan | 124140163 | [Folder logbook](https://github.com/abd-16z/K10_Karang_Sari_SIPENA/tree/main/08_Logbook_Pribadi) | — |

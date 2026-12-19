@@ -2,13 +2,13 @@
 
 **Kelompok 10 · Kapita Selekta IF25-41031 · Ganjil 2026/2027**  
 S1 Teknik Informatika · Institut Teknologi Sumatera  
-Mitra proyek SDGs Desa 4 (Pendidikan Berkualitas) · SMP Karya Utama, Desa Karang Sari, Kecamatan Jati Agung, Lampung Selatan
+Mitra proyek SDGs Desa 4 (Pendidikan Berkualitas) · SMP Karya Utama, Desa Karang Sari, Kecamatan Jati Agung, Lampung Selatan [Lihat lokasi di Google Maps](https://maps.app.goo.gl/WPGhxbXLvCba8aVC6)
 
 [Buka SIPENA](https://sipena-penilaian-akademik.vercel.app/) · [Kode sumber](https://github.com/Dhiandra67/SIPENA) · [Video demonstrasi](https://youtu.be/9Uem0--M2Uw?feature=shared) · [Seluruh luaran](07_Luaran/K10_Karang_Sari_Tautan_Luaran.md)
 
 SIPENA membantu guru memasukkan nilai dan menghitung nilai akhir berdasarkan bobot tiap komponen. Operator sekolah dapat memeriksa kelengkapan nilai, menyusun peringkat kelas, dan mengekspor rekap untuk e-Rapor.
 
-[Folder Google Drive](https://drive.google.com/drive/folders/1_B_4_DRzMocJ-1ajGSiqtSt6vn8yLdML) · [Lihat lokasi di Google Maps](https://maps.app.goo.gl/WPGhxbXLvCba8aVC6)
+[Folder Google Drive Kelompok 10](https://drive.google.com/drive/folders/1_B_4_DRzMocJ-1ajGSiqtSt6vn8yLdML)
 
 ## Anggota Kelompok 10
 

@@ -14,7 +14,6 @@ Kapita Selekta IF25-41031 · Institut Teknologi Sumatera · Ganjil 2026/2027
 | Panduan pengguna | [Unduh panduan PDF](../03_Produk/K10_Karang-Sari_User-Guide.pdf) |
 | Video demonstrasi kelompok | [Tonton di YouTube](https://youtu.be/9Uem0--M2Uw?feature=shared) |
 | Artikel media massa | [Mahasiswa ITERA Kembangkan SIPENA, Digitalisasi Penilaian SMP Karya Utama](https://www.kompasiana.com/salsabilafrag39/6ae3737bed641567b452da8a/mahasiswa-itera-kembangkan-sipena-digitalisasi-penilaian-smp-karya-utama) |
-| Artikel ilmiah | Artikel ilmiah, bukti pengiriman, dan LoA bersifat opsional dan belum tercantum di repositori ini. |
 
 ## Dokumen pengumpulan
 

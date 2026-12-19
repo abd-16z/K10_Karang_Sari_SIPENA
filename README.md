@@ -8,6 +8,8 @@ Mitra proyek SDGs Desa 4 (Pendidikan Berkualitas) · SMP Karya Utama, Desa Karan
 
 SIPENA membantu guru memasukkan nilai dan menghitung nilai akhir berdasarkan bobot tiap komponen. Operator sekolah dapat memeriksa kelengkapan nilai, menyusun peringkat kelas, dan mengekspor rekap untuk e-Rapor.
 
+[Folder Google Drive](https://drive.google.com/drive/folders/1_B_4_DRzMocJ-1ajGSiqtSt6vn8yLdML) · [Lihat lokasi di Google Maps](https://maps.app.goo.gl/WPGhxbXLvCba8aVC6)
+
 ## Anggota Kelompok 10
 
 | Nama | NIM | Peran | Tanggung jawab |
@@ -32,5 +34,3 @@ Pembagian tugas mengacu pada [laporan akhir, halaman 24](01_Laporan/K10_Karang-S
 | 06 Presentasi | [Slide presentasi akhir](06_Presentasi/K10_Karang-Sari_Presentasi-Akhir.pdf) |
 | 07 Luaran | [Daftar tautan luaran](07_Luaran/K10_Karang_Sari_Tautan_Luaran.md) · [Artikel Kompasiana](https://www.kompasiana.com/salsabilafrag39/6ae3737bed641567b452da8a/mahasiswa-itera-kembangkan-sipena-digitalisasi-penilaian-smp-karya-utama) |
 | 08 Logbook pribadi | [Logbook Abdul Aziz](08_Logbook_Pribadi/K10_Karang-Sari_Logbook_124140151.pdf) · [Video individu](https://youtu.be/bWce4q8madw) |
-
-Artikel ilmiah, bukti pengiriman, dan LoA bersifat opsional dan belum tercantum di repositori ini.
